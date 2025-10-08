@@ -46,19 +46,19 @@ namespace BigsunAPIProject.Controllers
             }
         }
 
-        [HttpGet("overdue-from-sp")]
-        public async Task<ActionResult> GetOverdueBooksFromStoredProcedure()
-        {
-            try
-            {
-                var overdueBooks = await _libraryService.GetOverdueBooksFromStoredProcedureAsync();
-                return Ok(overdueBooks);
-            }
-            catch (Exception ex)
-            {
-                _logger.LogError(ex, "Error retrieving overdue books from stored procedure");
-                return StatusCode(500, new { error = "An error occurred while retrieving overdue books" });
-            }
-        }
+        //[HttpGet("overdue-from-sp")]
+        //public async Task<ActionResult> GetOverdueBooksFromStoredProcedure()
+        //{
+        //    try
+        //    {
+        //        var overdueBooks = await _libraryService.GetOverdueBooksFromStoredProcedureAsync();
+        //        return Ok(overdueBooks);
+        //    }
+        //    catch (Exception ex)
+        //    {
+        //        _logger.LogError(ex, "Error retrieving overdue books from stored procedure");
+        //        return StatusCode(500, new { error = "An error occurred while retrieving overdue books" });
+        //    }
+        //}
     }
 }
